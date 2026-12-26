@@ -1,0 +1,1445 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Farm</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- ================= SIDEBAR ================= -->
+
+    <aside class="sidebar" id="sidebar">
+
+        <div class="sidebar-header">
+
+            <div class="logo">
+                🌱
+            </div>
+
+            <div>
+                <h2>Smart Farm</h2>
+                <span>AI + IoT</span>
+            </div>
+
+        </div>
+
+
+        <!-- Navigation -->
+
+        <nav class="sidebar-nav">
+
+            <button class="nav-item active"
+                    data-page="home">
+
+                <span>🏠</span>
+                <span>Home</span>
+
+            </button>
+
+
+            <button class="nav-item"
+                    data-page="dashboard">
+
+                <span>📊</span>
+                <span>Dashboard</span>
+
+            </button>
+
+
+            <button class="nav-item"
+                    data-page="crop">
+
+                <span>🌾</span>
+                <span>Crop Recommendation</span>
+
+            </button>
+
+
+            <button class="nav-item"
+                    data-page="disease">
+
+                <span>🦠</span>
+                <span>Disease Prediction</span>
+
+            </button>
+
+
+            <button class="nav-item"
+                    data-page="alerts">
+
+                <span>🚨</span>
+                <span>Alerts</span>
+
+            </button>
+
+
+            <button class="nav-item"
+                    data-page="profile">
+
+                <span>👤</span>
+                <span>Profile</span>
+
+            </button>
+
+        </nav>
+
+
+        <!-- Logout -->
+
+        <div class="sidebar-bottom">
+
+            <button id="logout-btn"
+                    class="logout-button">
+
+                <span>🚪</span>
+                <span>Logout</span>
+
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- ================= MAIN AREA ================= -->
+
+    <div class="main-wrapper">
+
+
+        <!-- Top bar -->
+
+        <header class="topbar">
+
+            <button id="menu-btn"
+                    class="menu-button">
+
+                ☰
+
+            </button>
+
+
+            <div class="topbar-title">
+
+                <h1 id="page-title">
+                    Home
+                </h1>
+
+                <p id="farmer-info">
+                    Welcome, Farmer
+                </p>
+
+            </div>
+
+
+            <div class="system-status">
+
+                <span class="status-dot"></span>
+
+                System Online
+
+            </div>
+
+        </header>
+
+
+        <!-- ================= PAGE CONTENT ================= -->
+
+        <main class="page-content">
+
+
+            <!-- HOME -->
+
+            <!-- ================= HOME PAGE ================= -->
+
+<section id="home-page" class="page">
+
+    <div class="home-page">
+
+        <!-- Welcome Section -->
+
+        <div class="home-hero">
+
+            <div class="home-hero-content">
+
+                <span class="home-badge">
+                    🌱 Smart Agriculture
+                </span>
+
+                <h1>
+                    Welcome to
+                    <span>Smart Farm</span>
+                </h1>
+
+                <p>
+                    Make smarter farming decisions using
+                    real-time IoT monitoring, AI-powered
+                    recommendations, and automated irrigation.
+                </p>
+
+                <div class="home-buttons">
+
+                    <button
+                        class="home-primary-btn"
+                        data-page="dashboard"
+                    >
+                        📊 View Dashboard
+                    </button>
+
+                    <button
+                        class="home-secondary-btn"
+                        data-page="crop"
+                    >
+                        🌾 Crop Recommendation
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="home-hero-icon">
+                🌾
+            </div>
+
+        </div>
+
+
+        <!-- Quick Access -->
+
+        <div class="home-section">
+
+            <div class="home-section-header">
+
+                <h2>Quick Access</h2>
+
+                <p>
+                    Access important Smart Farm features
+                    from one place.
+                </p>
+
+            </div>
+
+
+            <div class="quick-access-grid">
+
+
+                <!-- Dashboard -->
+
+                <div
+                    class="quick-card"
+                    data-page="dashboard"
+                >
+
+                    <div class="quick-icon">
+                        📊
+                    </div>
+
+                    <div>
+
+                        <h3>Farm Dashboard</h3>
+
+                        <p>
+                            Monitor real-time soil and
+                            environmental conditions.
+                        </p>
+
+                    </div>
+
+                    <span class="quick-arrow">
+                        →
+                    </span>
+
+                </div>
+
+
+                <!-- Crop Recommendation -->
+
+                <div
+                    class="quick-card"
+                    data-page="crop"
+                >
+
+                    <div class="quick-icon">
+                        🌾
+                    </div>
+
+                    <div>
+
+                        <h3>Crop Recommendation</h3>
+
+                        <p>
+                            Get AI-based crop suggestions
+                            using farm conditions.
+                        </p>
+
+                    </div>
+
+                    <span class="quick-arrow">
+                        →
+                    </span>
+
+                </div>
+
+
+                <!-- Disease Prediction -->
+
+                <div
+                    class="quick-card"
+                    data-page="disease"
+                >
+
+                    <div class="quick-icon">
+                        🦠
+                    </div>
+
+                    <div>
+
+                        <h3>Disease Prediction</h3>
+
+                        <p>
+                            Upload a crop leaf image to
+                            identify possible diseases.
+                        </p>
+
+                    </div>
+
+                    <span class="quick-arrow">
+                        →
+                    </span>
+
+                </div>
+
+
+                <!-- Alerts -->
+
+                <div
+                    class="quick-card"
+                    data-page="alerts"
+                >
+
+                    <div class="quick-icon">
+                        🔔
+                    </div>
+
+                    <div>
+
+                        <h3>Farm Alerts</h3>
+
+                        <p>
+                            View important notifications
+                            about your farm conditions.
+                        </p>
+
+                    </div>
+
+                    <span class="quick-arrow">
+                        →
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- How Smart Farm Works -->
+
+        <div class="home-section">
+
+            <div class="home-section-header">
+
+                <h2>How Smart Farm Works</h2>
+
+                <p>
+                    An intelligent system that combines
+                    IoT, AI, and automation.
+                </p>
+
+            </div>
+
+
+            <div class="workflow-grid">
+
+
+                <div class="workflow-card">
+
+                    <div class="workflow-number">
+                        01
+                    </div>
+
+                    <div class="workflow-icon">
+                        📡
+                    </div>
+
+                    <h3>Collect Data</h3>
+
+                    <p>
+                        Sensors collect soil and
+                        environmental information.
+                    </p>
+
+                </div>
+
+
+                <div class="workflow-card">
+
+                    <div class="workflow-number">
+                        02
+                    </div>
+
+                    <div class="workflow-icon">
+                        🧠
+                    </div>
+
+                    <h3>AI Analysis</h3>
+
+                    <p>
+                        AI analyzes the collected farm
+                        data and identifies conditions.
+                    </p>
+
+                </div>
+
+
+                <div class="workflow-card">
+
+                    <div class="workflow-number">
+                        03
+                    </div>
+
+                    <div class="workflow-icon">
+                        💡
+                    </div>
+
+                    <h3>Smart Decisions</h3>
+
+                    <p>
+                        The system provides crop and
+                        irrigation recommendations.
+                    </p>
+
+                </div>
+
+
+                <div class="workflow-card">
+
+                    <div class="workflow-number">
+                        04
+                    </div>
+
+                    <div class="workflow-icon">
+                        ⚙️
+                    </div>
+
+                    <h3>Automation</h3>
+
+                    <p>
+                        The irrigation system can
+                        automatically control the pump.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Project Features -->
+
+        <div class="home-section">
+
+            <div class="home-section-header">
+
+                <h2>Smart Farm Features</h2>
+
+                <p>
+                    Everything needed for intelligent
+                    farm management.
+                </p>
+
+            </div>
+
+
+            <div class="feature-grid">
+
+                <div class="feature-item">
+                    <strong>🌱</strong>
+                    <span>Real-time Monitoring</span>
+                </div>
+
+                <div class="feature-item">
+                    <strong>🤖</strong>
+                    <span>AI Recommendations</span>
+                </div>
+
+                <div class="feature-item">
+                    <strong>💧</strong>
+                    <span>Smart Irrigation</span>
+                </div>
+
+                <div class="feature-item">
+                    <strong>🔔</strong>
+                    <span>Farm Alerts</span>
+                </div>
+
+                <div class="feature-item">
+                    <strong>🦠</strong>
+                    <span>Disease Detection</span>
+                </div>
+
+                <div class="feature-item">
+                    <strong>📊</strong>
+                    <span>Sensor History</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+            <!-- DASHBOARD -->
+
+            <section id="dashboard-page"
+         class="page">
+
+    <!-- ================= DASHBOARD HEADER ================= -->
+
+    <div class="dashboard-header">
+
+        <div>
+            <h2>📊 Farm Dashboard</h2>
+
+            <p>
+                Real-time monitoring and intelligent
+                farm management
+            </p>
+        </div>
+
+        <span id="last-updated">
+            Updating...
+        </span>
+
+    </div>
+
+
+    <!-- ================= SENSOR CARDS ================= -->
+
+    <div class="sensor-grid">
+
+
+        <!-- Soil Moisture -->
+
+        <div class="sensor-card">
+
+            <div class="sensor-icon">
+                🌱
+            </div>
+
+            <div>
+
+                <h3>Soil Moisture</h3>
+
+                <p id="soil-moisture">
+                    -- %
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- Temperature -->
+
+        <div class="sensor-card">
+
+            <div class="sensor-icon">
+                🌡️
+            </div>
+
+            <div>
+
+                <h3>Temperature</h3>
+
+                <p id="temperature">
+                    -- °C
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- Humidity -->
+
+        <div class="sensor-card">
+
+            <div class="sensor-icon">
+                💧
+            </div>
+
+            <div>
+
+                <h3>Humidity</h3>
+
+                <p id="humidity">
+                    -- %
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- pH -->
+
+        <div class="sensor-card">
+
+            <div class="sensor-icon">
+                🧪
+            </div>
+
+            <div>
+
+                <h3>Soil pH</h3>
+
+                <p id="ph">
+                    --
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- Nitrogen -->
+
+        <div class="sensor-card">
+
+            <div class="sensor-icon">
+                N
+            </div>
+
+            <div>
+
+                <h3>Nitrogen</h3>
+
+                <p id="nitrogen">
+                    -- mg/kg
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- Phosphorus -->
+
+        <div class="sensor-card">
+
+            <div class="sensor-icon">
+                P
+            </div>
+
+            <div>
+
+                <h3>Phosphorus</h3>
+
+                <p id="phosphorus">
+                    -- mg/kg
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- Potassium -->
+
+        <div class="sensor-card">
+
+            <div class="sensor-icon">
+                K
+            </div>
+
+            <div>
+
+                <h3>Potassium</h3>
+
+                <p id="potassium">
+                    -- mg/kg
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- Rainfall -->
+
+        <div class="sensor-card">
+
+            <div class="sensor-icon">
+                🌧️
+            </div>
+
+            <div>
+
+                <h3>Rainfall</h3>
+
+                <p id="rainfall">
+                    -- mm
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================= DECISION CARDS ================= -->
+
+    <div class="decision-grid">
+
+
+        <!-- Irrigation -->
+
+        <div class="decision-card">
+
+            <div class="card-heading">
+
+                <span class="large-icon">
+                    💧
+                </span>
+
+                <div>
+
+                    <h2>Irrigation Decision</h2>
+
+                    <p>
+                        AI-based water management
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="decision-content">
+
+                <p class="label">
+                    Current Status
+                </p>
+
+                <h3 id="irrigation-status">
+                    Checking...
+                </h3>
+
+
+                <p class="label">
+                    Recommendation
+                </p>
+
+                <p id="irrigation-message">
+                    Checking...
+                </p>
+
+
+                <div class="pump-box">
+
+                    <span>
+                        Pump Status
+                    </span>
+
+                    <strong id="pump-status">
+                        OFF
+                    </strong>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Crop Recommendation -->
+
+        <div class="decision-card">
+
+            <div class="card-heading">
+
+                <span class="large-icon">
+                    🌾
+                </span>
+
+                <div>
+
+                    <h2>AI Crop Recommendation</h2>
+
+                    <p>
+                        Based on current farm conditions
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="crop-result">
+
+                <p class="label">
+                    Recommended Crop
+                </p>
+
+                <h3 id="recommended-crop">
+                    Checking...
+                </h3>
+
+                <p>
+                    Recommendation generated using
+                    soil and environmental conditions.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================= GRAPH ================= -->
+
+    <section class="chart-section">
+
+        <div class="section-title">
+
+            <div>
+
+                <h2>
+                    📊 Soil Moisture History
+                </h2>
+
+                <p>
+                    Recent soil moisture readings
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="chart-container">
+
+            <canvas id="moistureChart"></canvas>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= ALERTS PREVIEW ================= -->
+
+    <section class="alerts-section">
+
+        <h2>
+            ⚠️ Farm Alerts
+        </h2>
+
+        <div id="dashboard-farm-alerts">
+
+            <div class="alert normal-alert">
+
+                <span>✓</span>
+
+                <p>
+                    Monitoring farm conditions...
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</section>
+
+
+            <!-- CROP RECOMMENDATION -->
+
+<section id="crop-page"
+         class="page">
+
+    <div class="crop-page">
+
+        <!-- Page Header -->
+
+        <div class="page-header">
+
+            <div>
+                <h2>🌾 AI Crop Recommendation</h2>
+
+                <p>
+                    Get the most suitable crop based on
+                    current soil and environmental conditions.
+                </p>
+            </div>
+
+        </div>
+
+
+        <!-- Current Conditions -->
+
+        <div class="crop-section">
+
+            <h3>🌱 Current Farm Conditions</h3>
+
+            <div class="crop-condition-grid">
+
+                <div class="crop-condition-card">
+                    <span>🧪</span>
+                    <div>
+                        <p>Nitrogen</p>
+                        <strong id="crop-nitrogen">--</strong>
+                        <small>mg/kg</small>
+                    </div>
+                </div>
+
+
+                <div class="crop-condition-card">
+                    <span>🧪</span>
+                    <div>
+                        <p>Phosphorus</p>
+                        <strong id="crop-phosphorus">--</strong>
+                        <small>mg/kg</small>
+                    </div>
+                </div>
+
+
+                <div class="crop-condition-card">
+                    <span>🧪</span>
+                    <div>
+                        <p>Potassium</p>
+                        <strong id="crop-potassium">--</strong>
+                        <small>mg/kg</small>
+                    </div>
+                </div>
+
+
+                <div class="crop-condition-card">
+                    <span>💧</span>
+                    <div>
+                        <p>Soil Moisture</p>
+                        <strong id="crop-moisture">--</strong>
+                        <small>%</small>
+                    </div>
+                </div>
+
+
+                <div class="crop-condition-card">
+                    <span>🌡️</span>
+                    <div>
+                        <p>Temperature</p>
+                        <strong id="crop-temperature">--</strong>
+                        <small>°C</small>
+                    </div>
+                </div>
+
+
+                <div class="crop-condition-card">
+                    <span>💦</span>
+                    <div>
+                        <p>Humidity</p>
+                        <strong id="crop-humidity">--</strong>
+                        <small>%</small>
+                    </div>
+                </div>
+
+
+                <div class="crop-condition-card">
+                    <span>⚗️</span>
+                    <div>
+                        <p>Soil pH</p>
+                        <strong id="crop-ph">--</strong>
+                    </div>
+                </div>
+
+
+                <div class="crop-condition-card">
+                    <span>🌧️</span>
+                    <div>
+                        <p>Rainfall</p>
+                        <strong id="crop-rainfall">--</strong>
+                        <small>mm</small>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Recommendation -->
+
+        <div class="crop-recommendation-card">
+
+            <div class="crop-recommendation-icon">
+                🌾
+            </div>
+
+            <div class="crop-recommendation-content">
+
+                <p class="result-label">
+                    AI Recommended Crop
+                </p>
+
+                <h2 id="crop-page-recommendation">
+                    Analyzing...
+                </h2>
+
+                <p id="crop-recommendation-message">
+                    The AI model analyzes the current
+                    soil and environmental conditions
+                    to recommend a suitable crop.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- Information -->
+
+        <div class="crop-info-card">
+
+            <h3>💡 How the Recommendation Works</h3>
+
+            <p>
+                The AI model considers soil nutrients
+                such as Nitrogen, Phosphorus and Potassium,
+                along with temperature, humidity, soil pH
+                and rainfall to identify a suitable crop.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+            <!-- DISEASE -->
+
+            <!-- ================= DISEASE PREDICTION ================= -->
+
+<section id="disease-page" class="page">
+
+    <div class="disease-page">
+
+        <div class="page-header">
+
+            <div>
+                <h2>🌿 Crop Disease Prediction</h2>
+
+                <p>
+                    Upload a crop leaf image to identify
+                    possible diseases using AI.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="disease-card">
+
+            <!-- Upload Area -->
+
+            <div class="disease-upload">
+
+                <div class="upload-icon">
+                    📷
+                </div>
+
+                <h3>Upload Crop Leaf Image</h3>
+
+                <p>
+                    Select a clear image of the crop leaf
+                    for analysis.
+                </p>
+
+
+                <label for="disease-image" class="upload-button">
+                    Choose Image
+                </label>
+
+                <input
+                    type="file"
+                    id="disease-image"
+                    accept="image/*"
+                    hidden
+                >
+
+
+                <p id="selected-image-name"
+                   class="selected-image-name">
+                    No image selected
+                </p>
+
+            </div>
+
+
+            <!-- Image Preview -->
+
+            <div
+                id="disease-preview-container"
+                class="disease-preview-container"
+                style="display: none;"
+            >
+
+                <img
+                    id="disease-preview"
+                    src=""
+                    alt="Selected crop leaf"
+                >
+
+            </div>
+
+
+            <!-- Predict Button -->
+
+            <button
+                id="predict-disease-btn"
+                class="predict-disease-btn"
+            >
+                🔍 Predict Disease
+            </button>
+
+
+            <!-- Loading -->
+
+            <div
+                id="disease-loading"
+                class="disease-loading"
+                style="display: none;"
+            >
+                <p>🤖 Analyzing leaf image...</p>
+            </div>
+
+
+            <!-- Prediction Result -->
+<!-- Prediction Result -->
+
+<div
+    id="disease-result"
+    class="disease-result"
+    style="display: none;"
+>
+
+    <h3>Prediction Result</h3>
+
+    <div class="disease-result-box">
+
+        <p class="result-label">
+            Detected Disease
+        </p>
+
+        <h2 id="predicted-disease">
+            --
+        </h2>
+
+
+        <p class="result-label">
+            Confidence
+        </p>
+
+        <h3 id="disease-confidence">
+            --
+        </h3>
+
+
+        <!-- Disease Description -->
+
+        <div class="disease-info">
+
+            <p class="result-label">
+                Description
+            </p>
+
+            <p id="disease-description">
+                --
+            </p>
+
+        </div>
+
+
+        <!-- Remedy -->
+
+        <div class="disease-info">
+
+            <p class="result-label">
+                Recommended Remedy
+            </p>
+
+            <p id="disease-remedy">
+                --
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+            <!-- Error -->
+
+            <div
+                id="disease-error"
+                class="disease-error"
+                style="display: none;"
+            >
+                <p id="disease-error-message"></p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+            <!-- FARM ALERTS -->
+
+<section id="alerts-page" class="page">
+
+    <div class="alerts-page">
+
+        <!-- Page Header -->
+
+        <div class="page-header">
+
+            <div>
+                <h2>🚨 Farm Alerts</h2>
+
+                <p>
+                    Monitor important conditions and irrigation alerts for your farm.
+                </p>
+            </div>
+
+        </div>
+
+
+        <!-- Alerts Container -->
+
+        <div id="farm-alerts" class="farm-alerts">
+
+            <!-- Alerts will be loaded dynamically -->
+
+            <div class="alert success">
+                <span>✓</span>
+
+                <div>
+                    <strong>Loading Alerts</strong>
+
+                    <p>
+                        Checking your farm conditions...
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+            <!-- PROFILE -->
+
+<section id="profile-page"
+         class="page">
+
+    <div class="profile-page">
+
+        <!-- Page Header -->
+
+        <div class="page-header">
+
+            <div>
+
+                <h2>👤 Farmer Profile</h2>
+
+                <p>
+                    View your farmer and farm information.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- Profile Card -->
+
+        <div class="profile-card">
+
+            <div class="profile-avatar">
+                👤
+            </div>
+
+            <div class="profile-main-info">
+
+                <h2 id="profile-name">
+                    Loading...
+                </h2>
+
+                <p>
+                    Farmer
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- Farmer Information -->
+
+        <div class="profile-section">
+
+            <h3>Personal Information</h3>
+
+            <div class="profile-info-grid">
+
+                <div class="profile-info-item">
+
+                    <span class="profile-icon">
+                        👤
+                    </span>
+
+                    <div>
+
+                        <p>Farmer Name</p>
+
+                        <strong id="profile-farmer-name">
+                            --
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+                <div class="profile-info-item">
+
+                    <span class="profile-icon">
+                        📧
+                    </span>
+
+                    <div>
+
+                        <p>Email</p>
+
+                        <strong id="profile-email">
+                            --
+                        </strong>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Farm Information -->
+
+        <div class="profile-section">
+
+            <h3>🌾 Farm Information</h3>
+
+            <div class="profile-info-grid">
+
+                <div class="profile-info-item">
+
+                    <span class="profile-icon">
+                        🌱
+                    </span>
+
+                    <div>
+
+                        <p>Farm Name</p>
+
+                        <strong id="profile-farm-name">
+                            --
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+                <div class="profile-info-item">
+
+                    <span class="profile-icon">
+                        📍
+                    </span>
+
+                    <div>
+
+                        <p>Location</p>
+
+                        <strong id="profile-location">
+                            --
+                        </strong>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Note -->
+
+        <div class="profile-note">
+
+            <span>💡</span>
+
+            <p>
+                Your profile information is used to
+                personalize your Smart Farm dashboard.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+        </main>
+
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+</body>
+
+</html>

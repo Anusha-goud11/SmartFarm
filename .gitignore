@@ -1,0 +1,24 @@
+# Python environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Secrets
+.env
+.env.*
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+
+# Temporary files
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+# Local SQLite database
+database/*.db
